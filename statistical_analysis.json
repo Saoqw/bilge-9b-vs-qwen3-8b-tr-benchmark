@@ -1,0 +1,429 @@
+{
+  "total_questions": 7283,
+  "macro": {
+    "bilge": 60.57,
+    "qwen": 62.04,
+    "diff_bilge_minus_qwen": -1.47,
+    "se_bilge": 0.6,
+    "se_qwen": 0.6,
+    "se_diff": 0.85,
+    "ci95_diff": [
+      -3.14,
+      0.21
+    ],
+    "z": -1.718,
+    "p_raw": 0.08585956795307108
+  },
+  "micro": {
+    "bilge": 61.41,
+    "qwen": 61.6,
+    "diff_bilge_minus_qwen": -0.19,
+    "se_bilge": 0.55,
+    "se_qwen": 0.56,
+    "se_diff": 0.79,
+    "ci95_diff": [
+      -1.73,
+      1.35
+    ],
+    "z": -0.243,
+    "p_raw": 0.8078841834059459
+  },
+  "categories": {
+    "commonsense_4_tests": {
+      "n": 5064,
+      "macro_bilge": 64.17,
+      "macro_qwen": 58.63,
+      "macro_diff": 5.54,
+      "se_diff": 1.06,
+      "z": 5.234,
+      "p_raw": 1.657783244274513e-07,
+      "micro_bilge": 64.38,
+      "micro_qwen": 58.06,
+      "micro_diff": 6.32
+    },
+    "academic_2_tests": {
+      "n": 2219,
+      "macro_bilge": 53.38,
+      "macro_qwen": 68.86,
+      "macro_diff": -15.48,
+      "se_diff": 1.44,
+      "z": -10.745,
+      "p_raw": 6.2305900757011545e-27,
+      "micro_bilge": 54.62,
+      "micro_qwen": 69.67,
+      "micro_diff": -15.05
+    }
+  },
+  "benchmarks": [
+    {
+      "name": "TurkishMMLU",
+      "category": "Akademik & STEM",
+      "shots": "5-shot",
+      "n": 900,
+      "metric": "acc",
+      "bilge": 46.78,
+      "qwen": 64.56,
+      "se_bilge": 1.62,
+      "se_qwen": 1.54,
+      "se_source": "stratified_9x100",
+      "se_bilge_pooled": 1.66,
+      "se_qwen_pooled": 1.6,
+      "diff_bilge_minus_qwen": -17.78,
+      "se_diff": 2.24,
+      "ci95_bilge": [
+        43.6,
+        49.96
+      ],
+      "ci95_qwen": [
+        61.54,
+        67.58
+      ],
+      "ci95_diff": [
+        -22.16,
+        -13.4
+      ],
+      "z": -7.955,
+      "p_raw": 1.7965280014468762e-15,
+      "cohens_h": -0.36,
+      "rho_needed_for_p05": -15.492,
+      "p_holm": 1.0779168008681257e-14
+    },
+    {
+      "name": "GSM8K-TR",
+      "category": "Akademik & STEM",
+      "shots": "5-shot",
+      "n": 1319,
+      "metric": "exact_match (strict)",
+      "bilge": 59.97,
+      "qwen": 73.16,
+      "se_bilge": 1.35,
+      "se_qwen": 1.22,
+      "se_source": "reported",
+      "diff_bilge_minus_qwen": -13.19,
+      "se_diff": 1.82,
+      "ci95_bilge": [
+        57.32,
+        62.62
+      ],
+      "ci95_qwen": [
+        70.77,
+        75.55
+      ],
+      "ci95_diff": [
+        -16.76,
+        -9.62
+      ],
+      "z": -7.249,
+      "p_raw": 4.201878081760444e-13,
+      "cohens_h": -0.281,
+      "rho_needed_for_p05": -12.744,
+      "p_holm": 2.100939040880222e-12
+    },
+    {
+      "name": "XCOPA-TR",
+      "category": "Türkçe Sağduyu & Doğal Dil",
+      "shots": "5-shot",
+      "n": 500,
+      "metric": "acc",
+      "bilge": 72.2,
+      "qwen": 67.8,
+      "se_bilge": 2.005583388807087,
+      "se_qwen": 2.091666833001987,
+      "se_source": "analytical_exact (N=500)",
+      "diff_bilge_minus_qwen": 4.4,
+      "se_diff": 2.9,
+      "ci95_bilge": [
+        68.27,
+        76.13
+      ],
+      "ci95_qwen": [
+        63.7,
+        71.9
+      ],
+      "ci95_diff": [
+        -1.28,
+        10.08
+      ],
+      "z": 1.518,
+      "p_raw": 0.12891961733637816,
+      "cohens_h": 0.096,
+      "rho_needed_for_p05": 0.4,
+      "p_holm": 0.2578392346727563
+    },
+    {
+      "name": "ARC-Challenge-TR",
+      "category": "Türkçe Sağduyu & Doğal Dil",
+      "shots": "0-shot",
+      "n": 1172,
+      "metric": "acc_norm",
+      "bilge": 45.39,
+      "qwen": 44.37,
+      "se_bilge": 1.45,
+      "se_qwen": 1.45,
+      "se_source": "reported",
+      "diff_bilge_minus_qwen": 1.02,
+      "se_diff": 2.05,
+      "ci95_bilge": [
+        42.55,
+        48.23
+      ],
+      "ci95_qwen": [
+        41.53,
+        47.21
+      ],
+      "ci95_diff": [
+        -3.0,
+        5.04
+      ],
+      "z": 0.497,
+      "p_raw": 0.6188978075522592,
+      "cohens_h": 0.021,
+      "rho_needed_for_p05": 0.936,
+      "p_holm": 0.6188978075522592
+    },
+    {
+      "name": "Hellaswag-TR",
+      "category": "Türkçe Sağduyu & Doğal Dil",
+      "shots": "0-shot",
+      "n": 1554,
+      "metric": "acc_norm",
+      "bilge": 66.67,
+      "qwen": 59.01,
+      "se_bilge": 1.2,
+      "se_qwen": 1.25,
+      "se_source": "reported",
+      "diff_bilge_minus_qwen": 7.66,
+      "se_diff": 1.73,
+      "ci95_bilge": [
+        64.32,
+        69.02
+      ],
+      "ci95_qwen": [
+        56.56,
+        61.46
+      ],
+      "ci95_diff": [
+        4.26,
+        11.06
+      ],
+      "z": 4.421,
+      "p_raw": 9.839921055111851e-06,
+      "cohens_h": 0.159,
+      "rho_needed_for_p05": -4.091,
+      "p_holm": 2.9519763165335553e-05
+    },
+    {
+      "name": "PIQA-TR",
+      "category": "Türkçe Sağduyu & Doğal Dil",
+      "shots": "0-shot",
+      "n": 1838,
+      "metric": "acc_norm",
+      "bilge": 72.42,
+      "qwen": 63.33,
+      "se_bilge": 1.04,
+      "se_qwen": 1.12,
+      "se_source": "reported",
+      "diff_bilge_minus_qwen": 9.09,
+      "se_diff": 1.53,
+      "ci95_bilge": [
+        70.38,
+        74.46
+      ],
+      "ci95_qwen": [
+        61.13,
+        65.53
+      ],
+      "ci95_diff": [
+        6.09,
+        12.09
+      ],
+      "z": 5.947,
+      "p_raw": 2.724279094366277e-09,
+      "cohens_h": 0.195,
+      "rho_needed_for_p05": -8.23,
+      "p_holm": 1.0897116377465108e-08
+    }
+  ],
+  "turkish_mmlu_subjects": [
+    {
+      "subject_tr": "Biyoloji",
+      "subject_en": "biology",
+      "group": "Fen Bilimleri (STEM)",
+      "n": 100,
+      "bilge": 42.0,
+      "se_bilge": 4.96,
+      "qwen": 68.0,
+      "se_qwen_reported": 4.69,
+      "se_qwen_calc": 4.69,
+      "diff_bilge_minus_qwen": -26.0,
+      "diff_qwen_minus_bilge": 26.0,
+      "se_diff": 6.83,
+      "ci95_low_qwen_lead": 12.62,
+      "ci95_high_qwen_lead": 39.38,
+      "z": -3.809,
+      "p_raw": 0.0001397312533416499,
+      "cohens_h": 0.529,
+      "p_holm": 0.0012575812800748492
+    },
+    {
+      "subject_tr": "Kimya",
+      "subject_en": "chemistry",
+      "group": "Fen Bilimleri (STEM)",
+      "n": 100,
+      "bilge": 32.0,
+      "se_bilge": 4.69,
+      "qwen": 57.0,
+      "se_qwen_reported": 4.98,
+      "se_qwen_calc": 4.98,
+      "diff_bilge_minus_qwen": -25.0,
+      "diff_qwen_minus_bilge": 25.0,
+      "se_diff": 6.84,
+      "ci95_low_qwen_lead": 11.59,
+      "ci95_high_qwen_lead": 38.41,
+      "z": -3.655,
+      "p_raw": 0.0002569998062615749,
+      "cohens_h": 0.509,
+      "p_holm": 0.0020559984500925993
+    },
+    {
+      "subject_tr": "Tarih",
+      "subject_en": "history",
+      "group": "Sosyal & Beşeri Bilimler",
+      "n": 100,
+      "bilge": 47.0,
+      "se_bilge": 5.02,
+      "qwen": 71.0,
+      "se_qwen_reported": 4.56,
+      "se_qwen_calc": 4.56,
+      "diff_bilge_minus_qwen": -24.0,
+      "diff_qwen_minus_bilge": 24.0,
+      "se_diff": 6.78,
+      "ci95_low_qwen_lead": 10.71,
+      "ci95_high_qwen_lead": 37.29,
+      "z": -3.54,
+      "p_raw": 0.0003996258904073524,
+      "cohens_h": 0.493,
+      "p_holm": 0.002797381232851467
+    },
+    {
+      "subject_tr": "Fizik",
+      "subject_en": "physics",
+      "group": "Fen Bilimleri (STEM)",
+      "n": 100,
+      "bilge": 40.0,
+      "se_bilge": 4.92,
+      "qwen": 62.0,
+      "se_qwen_reported": 4.88,
+      "se_qwen_calc": 4.88,
+      "diff_bilge_minus_qwen": -22.0,
+      "diff_qwen_minus_bilge": 22.0,
+      "se_diff": 6.93,
+      "ci95_low_qwen_lead": 8.41,
+      "ci95_high_qwen_lead": 35.59,
+      "z": -3.174,
+      "p_raw": 0.0015058771340225611,
+      "cohens_h": 0.444,
+      "p_holm": 0.009035262804135366
+    },
+    {
+      "subject_tr": "Felsefe",
+      "subject_en": "philosophy",
+      "group": "Sosyal & Beşeri Bilimler",
+      "n": 100,
+      "bilge": 68.0,
+      "se_bilge": 4.69,
+      "qwen": 86.0,
+      "se_qwen_reported": 3.49,
+      "se_qwen_calc": 3.49,
+      "diff_bilge_minus_qwen": -18.0,
+      "diff_qwen_minus_bilge": 18.0,
+      "se_diff": 5.84,
+      "ci95_low_qwen_lead": 6.54,
+      "ci95_high_qwen_lead": 29.46,
+      "z": -3.08,
+      "p_raw": 0.0020718053832599263,
+      "cohens_h": 0.436,
+      "p_holm": 0.010359026916299632
+    },
+    {
+      "subject_tr": "Coğrafya",
+      "subject_en": "geography",
+      "group": "Sosyal & Beşeri Bilimler",
+      "n": 100,
+      "bilge": 57.0,
+      "se_bilge": 4.98,
+      "qwen": 73.0,
+      "se_qwen_reported": 4.46,
+      "se_qwen_calc": 4.46,
+      "diff_bilge_minus_qwen": -16.0,
+      "diff_qwen_minus_bilge": 16.0,
+      "se_diff": 6.68,
+      "ci95_low_qwen_lead": 2.9,
+      "ci95_high_qwen_lead": 29.1,
+      "z": -2.394,
+      "p_raw": 0.016643439241605152,
+      "cohens_h": 0.338,
+      "p_holm": 0.06657375696642061
+    },
+    {
+      "subject_tr": "Matematik",
+      "subject_en": "mathematics",
+      "group": "Fen Bilimleri (STEM)",
+      "n": 100,
+      "bilge": 29.0,
+      "se_bilge": 4.56,
+      "qwen": 42.0,
+      "se_qwen_reported": 4.96,
+      "se_qwen_calc": 4.96,
+      "diff_bilge_minus_qwen": -13.0,
+      "diff_qwen_minus_bilge": 13.0,
+      "se_diff": 6.74,
+      "ci95_low_qwen_lead": -0.21,
+      "ci95_high_qwen_lead": 26.21,
+      "z": -1.929,
+      "p_raw": 0.05368389024089601,
+      "cohens_h": 0.273,
+      "p_holm": 0.16105167072268803
+    },
+    {
+      "subject_tr": "Din Kültürü ve Ahlak Bilgisi",
+      "subject_en": "religion_and_ethics",
+      "group": "Sosyal & Beşeri Bilimler",
+      "n": 100,
+      "bilge": 62.0,
+      "se_bilge": 4.88,
+      "qwen": 74.0,
+      "se_qwen_reported": 4.41,
+      "se_qwen_calc": 4.41,
+      "diff_bilge_minus_qwen": -12.0,
+      "diff_qwen_minus_bilge": 12.0,
+      "se_diff": 6.58,
+      "ci95_low_qwen_lead": -0.89,
+      "ci95_high_qwen_lead": 24.89,
+      "z": -1.825,
+      "p_raw": 0.06803590907391929,
+      "cohens_h": 0.258,
+      "p_holm": 0.16105167072268803
+    },
+    {
+      "subject_tr": "Türk Dili ve Edebiyatı",
+      "subject_en": "turkish_language_and_literature",
+      "group": "Dil & Edebiyat",
+      "n": 100,
+      "bilge": 44.0,
+      "se_bilge": 4.99,
+      "qwen": 48.0,
+      "se_qwen_reported": 5.02,
+      "se_qwen_calc": 5.02,
+      "diff_bilge_minus_qwen": -4.0,
+      "diff_qwen_minus_bilge": 4.0,
+      "se_diff": 7.08,
+      "ci95_low_qwen_lead": -9.87,
+      "ci95_high_qwen_lead": 17.87,
+      "z": -0.565,
+      "p_raw": 0.5719506544206001,
+      "cohens_h": 0.08,
+      "p_holm": 0.5719506544206001
+    }
+  ]
+}
